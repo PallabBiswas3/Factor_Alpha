@@ -1,0 +1,11 @@
+numpy
+pandas
+cvxpy
+statsmodels
+scipy
+matplotlib
+pytest
+ruff
+mypy
+yfinance
+requests

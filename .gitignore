@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment
+.venv/
+
+# IDEs
+.vscode/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and cache
+logs/
+cache/
+
+# Data (if generated or large/sensitive)
+data/
+
+# OS generated files
+desktop.ini
